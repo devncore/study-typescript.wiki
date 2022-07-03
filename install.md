@@ -21,7 +21,7 @@ npm install -g typescript
 ```
 
 #### Local 설치
-로컬 설치 시에는 node_modules 소스가 local 영역에 설치됩니다.
+로컬 설치 시에는 node_modules 소스가 현재 위치에 설치됩니다.
 ```
 npm intsall typescript
 ```
