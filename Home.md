@@ -4,3 +4,4 @@
 
 - [핸드북 소개](the-typescript-handbook)
 - [타입스크립트 이론](typescript-javascript)
+- [설치하기](install)
