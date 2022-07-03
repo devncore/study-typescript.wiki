@@ -3,7 +3,7 @@
 
 <img src="https://user-images.githubusercontent.com/52397976/177046367-d88f5f6d-8337-49ce-8fdb-b10a3430fc8d.png" width="200"/>
 
-## 비주얼스튜디오
+## 비주얼스튜디오 코드
 비주얼스튜디오 코드에서 사용할 경우 Node.js와 npm이 기본적으로 설치되어있어야 합니다.
 
 
