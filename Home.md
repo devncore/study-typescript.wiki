@@ -3,3 +3,4 @@
 
 - [타입스크립트 추론](inference)
 - [정의하기](defining-types)
+- [타입 구성](composing-types)
