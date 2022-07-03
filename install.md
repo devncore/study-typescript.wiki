@@ -1,9 +1,18 @@
 ## 설치하기
-[타입스크립트 - Npm](https://www.npmjs.com/package/typescript)
-
+[타입스크립트 - Npm](https://www.npmjs.com/package/typescript)  
 <img src="https://user-images.githubusercontent.com/52397976/177046367-d88f5f6d-8337-49ce-8fdb-b10a3430fc8d.png" width="200"/>
 
-## 비주얼스튜디오 코드
+<br />
+<br />
+
+[비주얼스튜디오 코드](https://code.visualstudio.com)  
+<img src="https://user-images.githubusercontent.com/52397976/177046790-18bff28d-2f4b-4f23-abdb-ef56b4ea92f8.png" width="200"/>
+
+[노드 JS](https://nodejs.org/en/)  
+<img src="https://user-images.githubusercontent.com/52397976/177046876-03c15c4c-ffb8-4baf-921a-be05291b3dc3.png" width="200"/>
+
+
+
 비주얼스튜디오 코드에서 사용할 경우 Node.js와 npm이 기본적으로 설치되어있어야 합니다.
 
 
