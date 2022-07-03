@@ -13,10 +13,15 @@
 
 ## NPM 설치
 `node.js` 환경에서 global 또는 local 방식으로 TypeScript를 설치합니다.
+
+#### Global 설치
+`-g` 설치 시에는 node_modules가 temporary 임시 영역에 설치됩니다.
 ```
 npm install -g typescript
 ```
-또는 해당 위치(local)에 설치 할 경우에는
+
+#### Local 설치
+로컬 설치 시에는 node_modules 소스가 local 영역에 설치됩니다.
 ```
 npm intsall typescript
 ```
