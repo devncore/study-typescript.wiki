@@ -16,7 +16,7 @@
 ```
 npm install -g typescript
 ```
-또는 해당 위치(local)에 설치 할 경우
+또는 해당 위치(local)에 설치 할 경우에는
 ```
 npm intsall typescript
 ```
