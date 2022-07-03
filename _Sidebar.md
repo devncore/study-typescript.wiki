@@ -7,3 +7,4 @@
     - [구조적 타입 시스템](structural-type-system)
   - [설치하기](install)
   - [Everyday Types](everyday-types)
+    - [quyang](quyang)
