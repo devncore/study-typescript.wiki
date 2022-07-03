@@ -4,3 +4,4 @@
     - [정의하기](defining-types)
     - [타입 구성](composing-types)
     - [구조적 타입 시스템](structural-type-system)
+  - [Everyday Types](everyday-types)
