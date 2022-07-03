@@ -1,5 +1,5 @@
 ## 설치하기
-[타입스크립트](https://www.npmjs.com/package/typescript)
+[타입스크립트 - Npm](https://www.npmjs.com/package/typescript)
 
 <img src="https://user-images.githubusercontent.com/52397976/177046367-d88f5f6d-8337-49ce-8fdb-b10a3430fc8d.png" width="200"/>
 
