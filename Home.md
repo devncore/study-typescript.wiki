@@ -3,4 +3,4 @@
 타입스크립트 위키에 오신 것을 환영합니다.
 
 - [핸드북 소개](the-typescript-handbook)
-- [TS와 JS 비교]
+- [TS와 JS 비교](typescript-javascript)
