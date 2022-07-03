@@ -1,2 +1,3 @@
-- #### [[Home]]
-  - #### [타입추론](inference)
+- [[Home]]
+  - [타입추론](inference)
+  - [정의하기](defining-types)
