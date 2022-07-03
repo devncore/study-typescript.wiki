@@ -1,5 +1,14 @@
-## VS Code
+## 설치하기
+[타입스크립트](https://www.npmjs.com/package/typescript)
+
+<img src="https://user-images.githubusercontent.com/52397976/177046367-d88f5f6d-8337-49ce-8fdb-b10a3430fc8d.png" width="200"/>
+
+## 비주얼스튜디오
 비주얼스튜디오 코드에서 사용할 경우 Node.js와 npm이 기본적으로 설치되어있어야 합니다.
+
+
+## NPM 설치
+`node.js` 환경에서 global 또는 local 방식으로 TypeScript를 설치합니다.
 ```
 npm install -g typescript
 ```
