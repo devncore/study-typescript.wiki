@@ -8,3 +8,8 @@
 - [x] 핸드북은 글을 편하게 읽는 것에 포커스를 맞추기 위해 내용의 간결성을 지향한다.
 - [x] 타입스크립트를 설명하기 위해 자바스크립트를 상세하게 설명하지 않는다. 타입스크립트에 중점을 두도록 한다.
 - [x] 필요한 경우를 제외하고 타입스크립트와 상호작용하는 환경(React, Angular 등)에 대해 설명하지 않는다.
+
+
+
+### 자바스크립트 개발자를 위한 타입스크립트 지침서
+[TypeScript for JavaScript Programmers](https://www.typescriptlang.org/ko/docs/handbook/typescript-in-5-minutes.html).  
