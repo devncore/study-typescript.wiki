@@ -1,4 +1,4 @@
-# 핸드북 소개
+## 핸드북 소개
 
 타입스크립트 핸드북은 공식(Official)으로 제공하는 학습 문서입니다. [본문 확인](https://www.typescriptlang.org/ko/docs/handbook/intro.html)  
 
