@@ -6,5 +6,5 @@
     - [타입 구성](composing-types)
     - [구조적 타입 시스템](structural-type-system)
   - [설치하기](install)
-  - [Everyday Types](everyday-types)
-    - [quyang](quyang)
+  - [타입](types)
+    - [기본요소](primitives)
