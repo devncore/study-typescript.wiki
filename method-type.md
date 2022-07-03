@@ -10,3 +10,13 @@ function write(text) {
     console.log("write: " + text);
 }
 ```
+
+### 자바스크립트에서는 OK, 타입스크립트 Error
+
+```ts
+// 에러
+write(2022);
+
+// 오케이
+write("Hello");
+```
