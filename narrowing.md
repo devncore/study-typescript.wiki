@@ -7,3 +7,14 @@ function push(data: string | number) {
 }
 ```
 이 메서드는 string 또는 number를 매개변수로 넘겨 받아 data 값이 문자열일 때와 number일 때를 구분하여 코드를 구현해야 합니다.
+
+```ts
+function push(data: string | number) {
+    if (data === "string") {
+        return "string: " + data;
+    }
+
+    total += data;
+    return "number: " + data;
+}
+```
