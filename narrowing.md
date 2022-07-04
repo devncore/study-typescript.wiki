@@ -1,6 +1,6 @@
 ## Narrowing (좁히기)
 
-TypeScript는 Union Types 기능을 통해 여러 타입을 변수로 지정할 수가 있습니다. 예를 들어, 문자열이나 숫자를 매개변수로 넘겨 받는 메서드를 구현할 때 Union을 사용합니다.
+TypeScript는 Union Types 기능을 통해 여러 타입을 하나의 변수에 지정하는 것이 가능합니다. 예를 들어, 변수 또는 매개변수로 넘겨 받는 단일 값이 한 가지 이상의 타입이 될 수도 있는 경우에는 이 기능을 효과적으로 사용할 수 있습니다.
 ```ts
 function push(data: string | number) {
    throw new Error("Not implemented yet!");
