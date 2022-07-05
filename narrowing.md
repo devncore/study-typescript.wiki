@@ -19,6 +19,6 @@ if (typeof width === "number") {
 ```
 
 만약 width 값이 "number" 유형이 아니라면 앞서 number 체크 확인을 통해 width 유형이 string이란 것을 **타입스크립트**으로부터 보장 받을 수 있습니다.
-```
+```ts
 return width;
 ```
