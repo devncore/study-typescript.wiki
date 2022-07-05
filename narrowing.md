@@ -22,14 +22,3 @@ if (typeof width === "number") {
 ```
 return width;
 ```
-
-```ts
-function push(data: string | number) {
-    if (data === "string") {
-        return "string: " + data;
-    }
-
-    total += data;
-    return "number: " + data;
-}
-```
