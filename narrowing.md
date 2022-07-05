@@ -22,3 +22,10 @@ if (typeof width === "number") {
 ```ts
 return width;
 ```
+
+결과보기
+```ts
+getWidth(100); // 100px
+getWidth("50%"); // 50%
+getWidth("auto"); // auto
+```
