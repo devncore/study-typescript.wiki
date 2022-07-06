@@ -8,5 +8,7 @@
   - [설치하기](install)
   - [타입](types)
     - [기본요소 (Primitives)](primitives)
+    - [배열 (Array)](array)
+    - [매개변수 타입](method-type)
     - [유형 좁히기 (Narrowing)](narrowing)
     - [typeof 유형](typeof)
