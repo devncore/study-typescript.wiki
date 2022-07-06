@@ -2,7 +2,6 @@
 
 타입스크립트 위키에 오신 것을 환영합니다.
 
-- [[Home]]
   - [핸드북 소개](the-typescript-handbook)
   - [타입스크립트 이론](typescript-javascript)
     - [타입스크립트 추론](inference)
