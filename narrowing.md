@@ -25,7 +25,11 @@ return width;
 
 결과보기
 ```ts
-getWidth(100); // 100px
-getWidth("50%"); // 50%
-getWidth("auto"); // auto
+getWidth(100); 
+getWidth("50%"); 
+getWidth("auto"); 
+
+// 100px
+// 50%
+// auto
 ```
