@@ -2,6 +2,7 @@
 
 타입스크립트 위키에 오신 것을 환영합니다.
 
+
   - [핸드북 소개](the-typescript-handbook)
   - [타입스크립트 이론](typescript-javascript)
     - [타입스크립트 추론](inference)
@@ -11,5 +12,7 @@
   - [설치하기](install)
   - [타입](types)
     - [기본요소 (Primitives)](primitives)
+    - [배열 (Array)](array)
+    - [매개변수 타입 표기](method-type)
     - [유형 좁히기 (Narrowing)](narrowing)
-    - [typeof 유형](typeof)
+    - [타입 가드 (typeof guards)](typeof)
