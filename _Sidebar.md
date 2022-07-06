@@ -11,4 +11,4 @@
     - [배열 (Array)](array)
     - [매개변수 타입 표기](method-type)
     - [유형 좁히기 (Narrowing)](narrowing)
-    - [typeof 유형](typeof)
+    - [타입 가드 (typeof guards)](typeof)
