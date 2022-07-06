@@ -6,5 +6,6 @@
 - [타입스크립트 이론](typescript-javascript)
 - [설치하기](install)
 - [타입](types)
-  - [기본요소](primitives)
-- [유형 좁히기 (narrowing)](narrowing)
+    - [기본요소 (Primitives)](primitives)
+    - [유형 좁히기 (Narrowing)](narrowing)
+    - [typeof 유형](typeof)
