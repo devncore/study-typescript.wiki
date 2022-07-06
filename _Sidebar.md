@@ -8,5 +8,5 @@
   - [설치하기](install)
   - [타입](types)
     - [기본요소](primitives)
-  - [유형 좁히기 (narrowing)](narrowing)
-  - [typeof 유형](typeof)
+    - [유형 좁히기 (narrowing)](narrowing)
+    - [typeof 유형](typeof)
